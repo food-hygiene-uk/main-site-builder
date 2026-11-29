@@ -36,7 +36,7 @@
     "npm:eslint-plugin-unicorn@80.0.0": "80.0.0_eslint@10.15.0_typescript@7.0.2_jiti@2.7.0",
     "npm:eslint@10.15.0": "10.15.0_jiti@2.7.0",
     "npm:estree-walker@3.0.3": "3.0.3",
-    "npm:fast-check@4.10.3": "4.10.3",
+    "npm:fast-check@4.11.0": "4.11.0",
     "npm:fast-check@4.3.0": "4.3.0",
     "npm:htmlnano@3.7.0": "3.7.0_cssnano@9.9.0_postcss@8.5.33_svgo@4.1.0_terser@5.51.4",
     "npm:http-server@*": "14.1.1",
@@ -1746,8 +1746,8 @@
     "eventemitter3@4.0.7": {
       "integrity": "sha512-8guHBZCwKnFhYdHr2ysuRWErTwhoN2X8XELRlrRwpmfeY2jjuUN4taQMsULKUVo1K4DvZl+0pgfyoysHxvmvEw=="
     },
-    "fast-check@4.10.3": {
-      "integrity": "sha512-SBaU6nhh+sXxb05r2IHAKfxnR/1Pu6MqtHYaewM1BY6V5xzOxOk+4yoWO7WfeeyZG1iArFE6/DO/7iLYMUuOJg==",
+    "fast-check@4.11.0": {
+      "integrity": "sha512-V4Uc238rhQOdQlc+Gz7JG6SGBtrWnWL8d/6RyiBeCMcNKMhF6DZ0KkAVHJSyNV5r4lA0PmIpZ6iRpTVoz4qjoA==",
       "dependencies": [
         "pure-rand@8.4.2"
       ]
@@ -3611,7 +3611,7 @@
       "npm:eslint-plugin-promise@7.3.0",
       "npm:eslint-plugin-unicorn@80.0.0",
       "npm:eslint@10.15.0",
-      "npm:fast-check@4.10.3",
+      "npm:fast-check@4.11.0",
       "npm:htmlnano@3.7.0",
       "npm:http-server@14.1.1",
       "npm:jiti@2.7.0",
