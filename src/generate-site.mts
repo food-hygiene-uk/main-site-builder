@@ -56,7 +56,8 @@ Move CSS into mascot vector image
 
   const [rawSvg, rawCss] = await Promise.all([
     Deno.readTextFile(SOURCE_SVG),
-    Deno.readTextFile(ANIMATION_CSS)]);
+    Deno.readTextFile(ANIMATION_CSS),
+  ]);
 
   const processedCss = await postcss([postcssPresetEnv(), cssnano()]).process(
     rawCss,
