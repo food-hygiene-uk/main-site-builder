@@ -18,16 +18,6 @@ Exports the ESLint configuration using the `defineConfig` helper.
 This configuration includes rules and plugins for TypeScript, JavaScript, and Prettier.
 */
 export default defineConfig([
-  // tsPlugin.configs.recommended needs to be spread or included as an object
-  {
-    plugins: {
-      "@typescript-eslint": tsPlugin,
-    },
-    rules: {
-      ...tsPlugin.configs.recommended.rules,
-    },
-  },
-
   // Plugin configurations
   promisePlugin.configs["flat/recommended"],
   e18e.configs.recommended,
@@ -55,10 +45,6 @@ export default defineConfig([
         Event: "readonly",
         CustomEvent: "readonly",
       },
-    },
-    rules: {
-      // General rules
-      "no-unused-vars": "off", // Use @typescript-eslint/no-unused-vars instead
     },
   },
   compat.configs["flat/recommended"],
@@ -94,9 +80,13 @@ export default defineConfig([
     rules: {
       // ...tsPlugin.configs["eslint-recommended"].rules, // This might need adjustment
       ...tsPlugin.configs.recommended.rules, // Already included above
+      "no-unused-vars": "off", // Use @typescript-eslint/no-unused-vars instead
       "@typescript-eslint/no-unused-vars": [
         "warn",
-        { argsIgnorePattern: "^_" },
+        {
+          argsIgnorePattern: "^_",
+          ignoreRestSiblings: true,
+        },
       ],
       "@typescript-eslint/no-explicit-any": "warn",
       "@typescript-eslint/no-inferrable-types": "warn",

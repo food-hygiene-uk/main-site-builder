@@ -98,12 +98,9 @@ document.addEventListener("DOMContentLoaded", () => {
       listName.textContent = listData.name;
 
       const listDescription = document.createElement("p");
-      listDescription.textContent =
-        `${listData.establishments.length} establishments • Saved on ${
-          getListCreationDate(
-            listId,
-          ).toLocaleDateString()
-        }`;
+      listDescription.textContent = `${listData.establishments.length} establishments • Saved on ${getListCreationDate(
+        listId,
+      ).toLocaleDateString()}`;
 
       const listActions = document.createElement("div");
       listActions.className = "list-actions";
@@ -116,9 +113,8 @@ document.addEventListener("DOMContentLoaded", () => {
       const deleteButton = document.createElement("button");
       deleteButton.className = "delete-list-button";
       deleteButton.textContent = "Delete";
-      deleteButton.addEventListener(
-        "click",
-        (event) => handleDeleteClick(event, listId),
+      deleteButton.addEventListener("click", (event) =>
+        handleDeleteClick(event, listId),
       );
 
       listActions.append(viewButton);

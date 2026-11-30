@@ -1,6 +1,12 @@
 {
   "deno.enable": true,
-  "deno.enablePaths": ["./scripts", "./src", "./tests", "./deno.json"],
+  "deno.enablePaths": [
+    "./scripts",
+    "./src",
+    "./svgo",
+    "./tests",
+    "./deno.json"
+  ],
   "eslint.format.enable": true,
   "eslint.probe": [
     "css",

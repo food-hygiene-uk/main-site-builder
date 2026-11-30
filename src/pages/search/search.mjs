@@ -479,8 +479,8 @@ export const handlePageChange = async (page) => {
 
   // Update URL to reflect new page
   state.searchParams.set("pageNumber", page.toString());
-  const newRelativePathQuery = location.pathname + "?" +
-    state.searchParams.toString();
+  const newRelativePathQuery =
+    location.pathname + "?" + state.searchParams.toString();
   history.pushState(null, "", newRelativePathQuery);
 
   // Show loading state but don't hide containing elements

@@ -73,10 +73,10 @@ export class EstablishmentDisplay {
     this.container = options.container;
     this.establishmentList = options.establishmentList;
     this.sortOptions = options.sortOptions ?? DEFAULT_SORT_CONFIG.sortOptions;
-    this.defaultSortOption = options.defaultSortOption ??
-      DEFAULT_SORT_CONFIG.defaultSortOption;
-    this.defaultSortDirection = options.defaultSortDirection ??
-      DEFAULT_SORT_CONFIG.defaultSortDirection;
+    this.defaultSortOption =
+      options.defaultSortOption ?? DEFAULT_SORT_CONFIG.defaultSortOption;
+    this.defaultSortDirection =
+      options.defaultSortDirection ?? DEFAULT_SORT_CONFIG.defaultSortDirection;
     this.enableFiltering = options.enableFiltering !== false; // Default to true if not specified
 
     // Callbacks
@@ -170,9 +170,8 @@ export class EstablishmentDisplay {
     directionButton.className = "direction-button";
     this.#updateDirectionButton();
     directionButton.addEventListener("click", () => {
-      this.currentSortDirection = this.currentSortDirection === "natural"
-        ? "reverse"
-        : "natural";
+      this.currentSortDirection =
+        this.currentSortDirection === "natural" ? "reverse" : "natural";
       this.#updateDirectionButton();
       this.onSortChange(this.currentSortOption, this.currentSortDirection);
     });
@@ -193,12 +192,14 @@ export class EstablishmentDisplay {
   #updateDirectionButton() {
     if (!this.directionButton) return;
 
-    this.directionButton.title = this.currentSortDirection === "natural"
-      ? "Sort Descending"
-      : "Sort Ascending";
-    this.directionButton.innerHTML = this.currentSortDirection === "natural"
-      ? "&#8595;" // Down arrow for ascending (A->Z means values go down)
-      : "&#8593;"; // Up arrow for descending (Z->A means values go up)
+    this.directionButton.title =
+      this.currentSortDirection === "natural"
+        ? "Sort Descending"
+        : "Sort Ascending";
+    this.directionButton.innerHTML =
+      this.currentSortDirection === "natural"
+        ? "&#8595;" // Down arrow for ascending (A->Z means values go down)
+        : "&#8593;"; // Up arrow for descending (Z->A means values go up)
   }
 
   /**
