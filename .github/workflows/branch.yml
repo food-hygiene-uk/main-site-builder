@@ -70,7 +70,7 @@ jobs:
         run: deno ci
 
       - name: Run Deno test
-        run: deno test .
+        run: deno task deno:test
 
       - name: Run ESLint
         run: deno task eslint:check
