@@ -367,7 +367,7 @@ document.addEventListener("DOMContentLoaded", () => {
     try {
       // Load all establishments in parallel
       const establishmentPromises = establishmentIds.map((id) =>
-        fetchEstablishmentDetails(id)
+        fetchEstablishmentDetails(id),
       );
       const establishments = await Promise.all(establishmentPromises);
 
@@ -381,8 +381,7 @@ document.addEventListener("DOMContentLoaded", () => {
       allEstablishments = validEstablishments;
 
       // Update description
-      references.listDescription.textContent =
-        `${validEstablishments.length} establishments shared with you`;
+      references.listDescription.textContent = `${validEstablishments.length} establishments shared with you`;
 
       // Show save button if we have establishments
       if (references.saveListButton && validEstablishments.length > 0) {

@@ -24,9 +24,8 @@ const loadCSS = (href) => {
     link.rel = "stylesheet";
     link.href = href;
     link.addEventListener("load", () => resolve());
-    link.addEventListener(
-      "error",
-      () => reject(new Error(`Failed to load CSS: ${href}`)),
+    link.addEventListener("error", () =>
+      reject(new Error(`Failed to load CSS: ${href}`)),
     );
     document.head.append(link);
   });
@@ -43,9 +42,8 @@ const loadScript = (source) => {
     const script = document.createElement("script");
     script.src = source;
     script.addEventListener("load", () => resolve());
-    script.addEventListener(
-      "error",
-      () => reject(new Error(`Failed to load script: ${source}`)),
+    script.addEventListener("error", () =>
+      reject(new Error(`Failed to load script: ${source}`)),
     );
     document.head.append(script);
   });
@@ -253,11 +251,9 @@ const displayRecentlyViewed = (currentId) => {
   for (const establishment of recentLimit) {
     // Create link that will wrap the entire item
     const link = document.createElement("a");
-    link.href = `/region-${lacToRegionSlug[establishment.LocalAuthorityCode]}/${
-      slugify(
-        establishment.BusinessName,
-      )
-    }-${establishment.FHRSID}`;
+    link.href = `/region-${lacToRegionSlug[establishment.LocalAuthorityCode]}/${slugify(
+      establishment.BusinessName,
+    )}-${establishment.FHRSID}`;
     link.className = "establishment-link";
 
     // Create container

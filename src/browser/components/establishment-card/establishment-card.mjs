@@ -195,11 +195,9 @@ export class EstablishmentCard extends HTMLElement {
     const link = document.createElement("a");
     const regionSlug = lacToRegionSlug[establishment.LocalAuthorityCode];
     link.href = regionSlug
-      ? `/region-${regionSlug}/${
-        slugify(
+      ? `/region-${regionSlug}/${slugify(
           establishment.BusinessName,
-        )
-      }-${establishment.FHRSID}`
+        )}-${establishment.FHRSID}`
       : `#`;
     link.className = "details-link";
     link.textContent = "View details";

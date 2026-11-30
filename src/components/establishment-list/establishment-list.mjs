@@ -365,8 +365,7 @@ export class EstablishmentList {
           start + this.establishments.length - 1,
           this.totalResults,
         );
-        this.countElement.textContent =
-          `Showing ${start}-${end} of ${this.totalResults} results`;
+        this.countElement.textContent = `Showing ${start}-${end} of ${this.totalResults} results`;
       }
 
       // Update the display component if it exists

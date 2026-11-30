@@ -116,7 +116,7 @@ jobs:
 
       - name: Run Deno test
         working-directory: ./repos/source
-        run: deno test
+        run: deno task deno:test
 
       - name: Run ESLint
         working-directory: ./repos/source

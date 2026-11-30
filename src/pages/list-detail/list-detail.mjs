@@ -253,8 +253,7 @@ document.addEventListener("DOMContentLoaded", () => {
     parameters.set("data", encodeEstablishmentIds(ids));
 
     // Generate the complete share URL
-    const shareUrl =
-      `${location.origin}/lists/shared/?${parameters.toString()}`;
+    const shareUrl = `${location.origin}/lists/shared/?${parameters.toString()}`;
 
     return shareUrl;
   };
@@ -310,11 +309,9 @@ document.addEventListener("DOMContentLoaded", () => {
       if (savedList) {
         listInfo = {
           title: savedList.name,
-          description: `Saved on ${
-            getListCreationDate(
-              listId,
-            ).toLocaleDateString()
-          }`,
+          description: `Saved on ${getListCreationDate(
+            listId,
+          ).toLocaleDateString()}`,
         };
 
         // Show delete button for saved lists
@@ -375,7 +372,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
         establishments = await Promise.all(
           savedList.establishments.map((item) =>
-            fetchEstablishmentDetails(item.FHRSID)
+            fetchEstablishmentDetails(item.FHRSID),
           ),
         );
       }

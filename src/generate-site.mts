@@ -18,6 +18,9 @@ import { outputListDetailPage } from "./pages/list-detail/list-detail.mts";
 import { outputListSharedPage } from "./pages/list-shared/list-shared.mts";
 import { outputRegionMapJS } from "./generate-site/output-region-map-js.mts";
 import { itlRegionSlugs } from "./lib/region/region.mts";
+import postcss from "postcss";
+import cssnano from "cssnano";
+import postcssPresetEnv from "postcss-preset-env";
 
 // Ensure build/dist directories exist
 console.log("Setting up directories...");
@@ -51,12 +54,23 @@ Move CSS into mascot vector image
   const ANIMATION_CSS = "./dist/images/mascot.css";
   const OUTPUT_SVG = "./dist/images/mascot.svg";
 
-  const rawSvg = await Deno.readTextFile(SOURCE_SVG);
-  const rawCss = await Deno.readTextFile(ANIMATION_CSS);
+  const [rawSvg, rawCss] = await Promise.all([
+    Deno.readTextFile(SOURCE_SVG),
+    Deno.readTextFile(ANIMATION_CSS),
+  ]);
+
+  const processedCss = await postcss([postcssPresetEnv(), cssnano()]).process(
+    rawCss,
+    {
+      from: undefined,
+    },
+  );
+
+  console.dir(processedCss.css, { depth: 0 });
 
   // 2. Inject your CSS wrapped in CDATA right before the closing </svg> tag
   const styleBlock =
-    `<style type="text/css"><![CDATA[\n${rawCss}\n]]></style>\n</svg>`;
+    `<style type="text/css"><![CDATA[\n${processedCss.css}\n]]></style>\n</svg>`;
   const finalSvg = rawSvg.replace(/<\/svg>\s*$/i, () => styleBlock);
 
   await Deno.writeTextFile(OUTPUT_SVG, finalSvg);

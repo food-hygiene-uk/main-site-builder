@@ -51,7 +51,9 @@
     "./assets/google3decab8acc23e179.html",
     "**/*.mts",
     "**/*.ts",
-    "stylelint.config.mjs"
+    "stylelint.config.mjs",
+    "svgo.config.mjs",
+    "./svgo/flat-config.mjs"
   ],
   "lint": {
     "rules": {

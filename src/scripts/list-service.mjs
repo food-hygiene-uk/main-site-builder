@@ -85,7 +85,7 @@ Checks if an establishment is on any saved list.
 export const isEstablishmentOnList = (FHRSID) => {
   const savedLists = getSavedLists();
   return Object.values(savedLists).some((list) =>
-    list.establishments.some((est) => est.FHRSID === FHRSID)
+    list.establishments.some((est) => est.FHRSID === FHRSID),
   );
 };
 

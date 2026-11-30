@@ -14,7 +14,7 @@ export const filterEstablishments = (establishments, filterText) => {
 
   const filterTextLower = filterText.toLowerCase();
   return establishments.filter((establishment) =>
-    establishment.BusinessName.toLowerCase().includes(filterTextLower)
+    establishment.BusinessName.toLowerCase().includes(filterTextLower),
   );
 };
 

@@ -71,6 +71,10 @@
       "description": "Updates the lock file",
       "command": "deno install --frozen=false --entrypoint src/generate-site.mts"
     },
+    "deno:test": {
+      "description": "Run Deno tests with permissions",
+      "command": "deno test --allow-env --coverage"
+    },
     "deno:update-dependencies": {
       "description": "Updates Deno dependencies",
       "command": "deno outdated && deno outdated --update --latest"
@@ -85,8 +89,7 @@
     },
     "git:pre-commit": {
       "description": "Updates and validadates the code as done in CI",
-      "command": "deno test --coverage && deno task eslint:check && deno task stylelint:check && deno task prettier:debug-check && deno task prettier:write && deno fmt",
-      "dependencies": ["deno:lock-update", "deno:lint", "deno:check"]
+      "command": "deno task deno:lock-update && deno task deno:lint && deno task deno:check && deno task deno:test --coverage && deno task eslint:check && deno task stylelint:check && deno task prettier:debug-check && deno task prettier:write && deno fmt"
     },
     "playwright:install": {
       "description": "Installs Playwright dependencies",
@@ -98,8 +101,7 @@
     },
     "playwright:test": {
       "description": "Runs Playwright tests",
-      "dependencies": ["playwright:install"],
-      "command": "deno run --allow-all playwright test"
+      "command": "deno task playwright:install && deno run --allow-all playwright test"
     },
     "prettier:debug-check": {
       "description": "Runs prettier on the code through Deno - --debug-check",
@@ -127,7 +129,7 @@
     },
     "test:e2e": {
       "description": "Runs end-to-end tests",
-      "dependencies": ["playwright:test"]
+      "command": "deno task playwright:test"
     },
     "gallery:generate": {
       "description": "Generates the user journey visual review gallery",
@@ -135,8 +137,7 @@
     },
     "test:journeys": {
       "description": "Runs Playwright user journey tests and builds review gallery",
-      "dependencies": ["playwright:install"],
-      "command": "deno run --allow-all playwright test tests/e2e/journeys && deno task gallery:generate"
+      "command": "deno task playwright:install && deno run --allow-all playwright test tests/e2e/journeys && deno task gallery:generate"
     },
     "review:journeys": {
       "description": "Serves the user journey review portal locally",
@@ -181,7 +182,11 @@
     "node_modules/",
     "playwright-report/",
     "test-results/",
-    "./assets/google3decab8acc23e179.html"
+    "./assets/google3decab8acc23e179.html",
+    "**/*.js",
+    "**/*.mjs",
+    "!svgo.config.mjs",
+    "!./svgo/flat-config.mjs"
   ],
   "nodeModulesDir": "auto"
 }

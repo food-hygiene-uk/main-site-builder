@@ -87,9 +87,8 @@ function initEyeTracking(svg, idleDelay = 4000) {
         const distance = Math.hypot(dx, dy);
 
         // Simplified proportional clamping: scales smoothly up to maxOffset
-        const factor = distance > 0
-          ? Math.min(distance, part.reach) / part.reach
-          : 0;
+        const factor =
+          distance > 0 ? Math.min(distance, part.reach) / part.reach : 0;
         const angle = Math.atan2(dy, dx);
 
         const offsetX = Math.cos(angle) * part.maxOffset * factor;
@@ -126,8 +125,8 @@ async function loadInteractiveMascot() {
       "image/svg+xml",
     );
     const svg = domDocument.querySelector("svg");
-    if (!svg) {
-      throw new Error("No SVG found.");
+    if (!svg || domDocument.querySelector("parsererror")) {
+      throw new Error("No valid SVG found.");
     }
     const width = Number(svg.getAttribute("width"));
     const height = Number(svg.getAttribute("height"));
