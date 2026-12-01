@@ -153,14 +153,16 @@ jobs:
           find ./repos/source/dist -name "*.mjs" -type f -exec npx terser {} -c -m -o {} \;
 
       - name: Optimize SVG files
+        working-directory: ./repos/source
         run: |
-          find ./repos/source/dist -name "*.svg" -type f -exec npx svgo {} -o {} \;
+          find ./dist -name "*.svg" -type f -exec npx svgo {} -o {} \;
 
       - name: Optimize images
+        working-directory: ./repos/source
         run: |
           sudo apt-get update && sudo apt-get install -y optipng jpegoptim
-          find ./repos/source/dist -name "*.png" -exec optipng -o5 {} \;
-          find ./repos/source/dist -name "*.jpg" -name "*.jpeg" -exec jpegoptim --max=85 {} \;
+          find ./dist -name "*.png" -exec optipng -o5 {} \;
+          find ./dist -name "*.jpg" -name "*.jpeg" -exec jpegoptim --max=85 {} \;
 
       - name: Run Playwright tests
         working-directory: ./repos/source
