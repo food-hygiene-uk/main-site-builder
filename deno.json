@@ -20,7 +20,7 @@
     "components/establishment-card/": "./src/browser/components/establishment-card/",
     "components/": "./src/components/",
     "cssnano-preset-advanced": "npm:cssnano-preset-advanced@10.0.0",
-    "cssnano": "npm:cssnano@9.9.0",
+    "cssnano": "npm:cssnano@10.0.0",
     "eslint-config-prettier": "npm:eslint-config-prettier@10.1.8",
     "eslint-cssicorn": "npm:eslint-cssicorn@0.3.0",
     "eslint-package-json": "npm:eslint-package-json@3.0.0",

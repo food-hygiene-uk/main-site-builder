@@ -26,7 +26,7 @@
     "npm:browserslist@4.29.6": "4.29.6",
     "npm:caniuse-lite@1.0.30001828": "1.0.30001828",
     "npm:cssnano-preset-advanced@10.0.0": "10.0.0_postcss@8.5.33",
-    "npm:cssnano@9.9.0": "9.9.0_postcss@8.5.33",
+    "npm:cssnano@10.0.0": "10.0.0_postcss@8.5.33",
     "npm:eslint-config-prettier@10.1.8": "10.1.8_eslint@10.15.0_jiti@2.7.0",
     "npm:eslint-cssicorn@0.3.0": "0.3.0_@eslint+css@2.0.1_eslint@10.15.0_jiti@2.7.0",
     "npm:eslint-package-json@3.0.0": "3.0.0_eslint@10.15.0_jiti@2.7.0",
@@ -118,8 +118,8 @@
         "keyv"
       ]
     },
-    "@colordx/core@7.3.0": {
-      "integrity": "sha512-LVzTTPhX7wpy7TkGjouA9zbbCBIw92RGm7ZQqSKFE0oYE3sMx2FGXz90eVpgw7k/+wrrY+qJ86nHXifZWMS5jA=="
+    "@colordx/core@7.5.0": {
+      "integrity": "sha512-RikRlLV2j5QR6Jj5NrJn/CxqZzuWgfya/OuDLng7ZG/ZYQ73drvDGjE0ad8oNk/02/E3W8kQv0hL5LjIK2H0/g=="
     },
     "@csstools/cascade-layer-name-parser@3.0.3_@csstools+css-parser-algorithms@4.0.3_@csstools+css-tokenizer@4.0.3": {
       "integrity": "sha512-9HiTRVY6yOywrAlBBlQ8KToKfwBlDmLNqTvh52BIe323BepJtFyWc+WQ4NnKWlTrvf3doP+EBOyAbnmFH/ay9Q==",
@@ -1398,15 +1398,24 @@
         "postcss"
       ]
     },
-    "cssnano@9.9.0_postcss@8.5.33": {
-      "integrity": "sha512-JS914Th2NRk2979JHJvbE3UjPtLmyXtPnr23NNul9BOQwEt9r/A2aM1STrKtKHAPc3XRaUDwMoqkXnjEpgHkAw==",
+    "cssnano@10.0.0_postcss@8.5.33": {
+      "integrity": "sha512-Ic7KNIMa4syYihwK6OwjdTuqi/XuYUMHeOi1rwFT40wkPhlQ6XOPc3rGcooGdinq0eJIKZh1YSmt5mCySs9wQg==",
       "dependencies": [
         "@colordx/core",
         "@csstools/css-tokenizer",
         "browserslist",
-        "caniuse-api",
+        "caniuse-lite",
         "postcss",
         "postcss-calc"
+      ]
+    },
+    "cssnano@9.9.0_postcss@8.5.33": {
+      "integrity": "sha512-JS914Th2NRk2979JHJvbE3UjPtLmyXtPnr23NNul9BOQwEt9r/A2aM1STrKtKHAPc3XRaUDwMoqkXnjEpgHkAw==",
+      "dependencies": [
+        "@csstools/css-tokenizer",
+        "browserslist",
+        "caniuse-api",
+        "postcss"
       ]
     },
     "csso@5.0.5": {
@@ -1910,7 +1919,7 @@
         "@types/relateurl",
         "commander@15.1.0",
         "cosmiconfig",
-        "cssnano",
+        "cssnano@9.9.0_postcss@8.5.33",
         "entities@9.0.0",
         "postcss",
         "posthtml",
@@ -1919,7 +1928,7 @@
         "tinyglobby"
       ],
       "optionalPeers": [
-        "cssnano",
+        "cssnano@9.9.0_postcss@8.5.33",
         "postcss",
         "svgo",
         "terser"
@@ -2632,8 +2641,8 @@
         "postcss-selector-parser"
       ]
     },
-    "postcss-calc@11.2.2_postcss@8.5.33": {
-      "integrity": "sha512-wSquceGIY20fnsXcdIYtzW0r34aoXlT6iDYpYKpgR5Ax/KCZMDteE54Z+4Ee24ryYkjnRU5F3cxvhRfNp6t5VA==",
+    "postcss-calc@11.3.0_postcss@8.5.33": {
+      "integrity": "sha512-DjOpy9au57PK8MXPrjDbGIVjO6VN4CGy4ADzPGi1vEJ0XOpJ/MxoCB5FRgQ3Hnv58oobpBZtERS/qwQVT3WPWQ==",
       "dependencies": [
         "@csstools/css-tokenizer",
         "postcss"
@@ -3599,7 +3608,7 @@
       "npm:browserslist@4.29.6",
       "npm:caniuse-lite@1.0.30001828",
       "npm:cssnano-preset-advanced@10.0.0",
-      "npm:cssnano@9.9.0",
+      "npm:cssnano@10.0.0",
       "npm:eslint-config-prettier@10.1.8",
       "npm:eslint-cssicorn@0.3.0",
       "npm:eslint-package-json@3.0.0",
