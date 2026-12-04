@@ -31,7 +31,7 @@
     "npm:eslint-cssicorn@0.3.0": "0.3.0_@eslint+css@2.0.1_eslint@10.15.0_jiti@2.7.0",
     "npm:eslint-package-json@3.0.0": "3.0.0_eslint@10.15.0_jiti@2.7.0",
     "npm:eslint-plugin-compat@7.0.2": "7.0.2_eslint@10.15.0_jiti@2.7.0",
-    "npm:eslint-plugin-jsdoc@65.5.6": "65.5.6_eslint@10.15.0_typescript@7.0.2_jiti@2.7.0",
+    "npm:eslint-plugin-jsdoc@65.5.7": "65.5.7_eslint@10.15.0_typescript@7.0.2_jiti@2.7.0",
     "npm:eslint-plugin-promise@7.3.0": "7.3.0_eslint@10.15.0_jiti@2.7.0",
     "npm:eslint-plugin-unicorn@80.0.0": "80.0.0_eslint@10.15.0_typescript@7.0.2_jiti@2.7.0",
     "npm:eslint@10.15.0": "10.15.0_jiti@2.7.0",
@@ -667,7 +667,7 @@
       "dependencies": [
         "@types/estree@1.0.11",
         "@typescript-eslint/types",
-        "comment-parser@1.4.11",
+        "comment-parser",
         "esquery",
         "jsdoc-type-pratt-parser"
       ]
@@ -1267,9 +1267,6 @@
     "comment-parser@1.4.11": {
       "integrity": "sha512-bZMt5Mw4GgsMmnOZ5mHsHzyexC5JgzDbyMk5P0/RMqVPbK9sL+qOQyTGO95xCWQ8VhUzCbTdKkgcgGuofaVjuw=="
     },
-    "comment-parser@1.4.9": {
-      "integrity": "sha512-+2AvZKjJaNq9GQljm3tr0utwrig5BL+jgJGvz5rDpGKNIp+ojcRXWUwBbh/sGIi1QCprR6PsKFakub+w1v+4hQ=="
-    },
     "core-js-compat@3.51.0": {
       "integrity": "sha512-52r6fkXgxv4GLMjmFcMWRx7X9bw071xTTdrDcdyPGRqU2oE+9pCG0bAOMifSBdLw0JRBZKEF0q3B55qPlLuE8g==",
       "dependencies": [
@@ -1594,15 +1591,15 @@
         "semver"
       ]
     },
-    "eslint-plugin-jsdoc@65.5.6_eslint@10.15.0_typescript@7.0.2_jiti@2.7.0": {
-      "integrity": "sha512-nYdMd2a2332uNMCCnlsmTQ9cZDgYFMycqG3NXwmgtA8E1t7mI3Jx9gfp89knsXcP5agqRmbA8+P95CfBFEaNTg==",
+    "eslint-plugin-jsdoc@65.5.7_eslint@10.15.0_typescript@7.0.2_jiti@2.7.0": {
+      "integrity": "sha512-mU8DSy+2nCiz2e2QvU4jVH32fEjguVJW4mcoNJZTCvzyt4X+2MTpulBn6N177o+EIs5/IjQ8WVG8fbwRlZ7ABQ==",
       "dependencies": [
         "@es-joy/escodegen",
         "@es-joy/jsdoccomment",
         "@es-joy/resolve.exports",
         "@typescript-eslint/utils",
         "are-docs-informative",
-        "comment-parser@1.4.9",
+        "comment-parser",
         "debug",
         "escape-string-regexp@5.0.0",
         "eslint",
@@ -3613,7 +3610,7 @@
       "npm:eslint-cssicorn@0.3.0",
       "npm:eslint-package-json@3.0.0",
       "npm:eslint-plugin-compat@7.0.2",
-      "npm:eslint-plugin-jsdoc@65.5.6",
+      "npm:eslint-plugin-jsdoc@65.5.7",
       "npm:eslint-plugin-promise@7.3.0",
       "npm:eslint-plugin-unicorn@80.0.0",
       "npm:eslint@10.15.0",
