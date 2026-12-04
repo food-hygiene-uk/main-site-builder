@@ -27,7 +27,7 @@
     "npm:caniuse-lite@1.0.30001828": "1.0.30001828",
     "npm:cssnano-preset-advanced@10.0.0": "10.0.0_postcss@8.5.33",
     "npm:cssnano@10.0.0": "10.0.0_postcss@8.5.33",
-    "npm:eslint-config-prettier@10.1.8": "10.1.8_eslint@10.15.0_jiti@2.7.0",
+    "npm:eslint-config-prettier@10.1.9": "10.1.9_eslint@10.15.0",
     "npm:eslint-cssicorn@0.3.0": "0.3.0_@eslint+css@2.0.1_eslint@10.15.0_jiti@2.7.0",
     "npm:eslint-package-json@3.0.0": "3.0.0_eslint@10.15.0_jiti@2.7.0",
     "npm:eslint-plugin-compat@7.0.2": "7.0.2_eslint@10.15.0_jiti@2.7.0",
@@ -1551,8 +1551,8 @@
     "escape-string-regexp@5.0.0": {
       "integrity": "sha512-/veY75JbMK4j1yjvuUxuVsiS/hr/4iHs9FTT6cgTexxdE0Ly/glccBAkloH/DofkjRbZU3bnoj38mOmhkZ0lHw=="
     },
-    "eslint-config-prettier@10.1.8_eslint@10.15.0_jiti@2.7.0": {
-      "integrity": "sha512-82GZUjRS0p/jganf6q1rEO25VSoHH0hKPCTrgillPjdI/3bgBhAE1QzHrHTizjpRvy6pGAvKjDJtk2pF9NDq8w==",
+    "eslint-config-prettier@10.1.9_eslint@10.15.0": {
+      "integrity": "sha512-JnOR0K4u67CWOiSS3vaduGlLUWS32lGiyglMIV6AyvK9DBRpS+QhR2ESKaUe2eWGRsdVmrxy77yaOk2hzDa4Bg==",
       "dependencies": [
         "eslint"
       ],
@@ -3609,7 +3609,7 @@
       "npm:caniuse-lite@1.0.30001828",
       "npm:cssnano-preset-advanced@10.0.0",
       "npm:cssnano@10.0.0",
-      "npm:eslint-config-prettier@10.1.8",
+      "npm:eslint-config-prettier@10.1.9",
       "npm:eslint-cssicorn@0.3.0",
       "npm:eslint-package-json@3.0.0",
       "npm:eslint-plugin-compat@7.0.2",
