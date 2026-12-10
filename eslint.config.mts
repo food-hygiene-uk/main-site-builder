@@ -8,6 +8,7 @@ import json from "@eslint/json";
 import markdown from "@eslint/markdown";
 import prettierConfig from "eslint-config-prettier";
 import packageJson from "eslint-package-json";
+// @ts-expect-error eslint-plugin-promise does not ship types
 import promisePlugin from "eslint-plugin-promise";
 import tsParser from "@typescript-eslint/parser";
 import tsPlugin from "@typescript-eslint/eslint-plugin";
@@ -192,6 +193,7 @@ export default defineConfig([
       "css/use-baseline": [
         "error",
         {
+          allowAtRules: ["property"],
           allowFunctions: ["light-dark"],
           allowProperties: [
             "accent-color",

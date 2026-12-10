@@ -1,3 +1,299 @@
+/* Registered Custom Properties */
+@property --motion {
+  syntax: "reduce | no-preference";
+  inherits: true;
+  initial-value: reduce;
+}
+
+/* Information and background colors */
+@property --primary-blue {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #f1d;
+}
+
+@property --primary-blue-highlight {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #f1d;
+}
+
+@property --primary-blue-lowlight {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #f1d;
+}
+
+@property --light-blue {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #f1d;
+}
+
+@property --teal {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #f1d;
+}
+
+@property --grey {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #f1d;
+}
+
+@property --light-grey {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #f1d;
+}
+
+@property --hygiene-green {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #f1d;
+}
+
+@property --hygiene-green-lighter {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #f1d;
+}
+
+@property --hygiene-green-darker {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #f1d;
+}
+
+@property --hygiene-green-highlight {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #f1d;
+}
+
+@property --hygiene-green-lowlight {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #f1d;
+}
+
+@property --near-white {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #f1d;
+}
+
+@property --near-white-lighter {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #f1d;
+}
+
+@property --near-white-darker {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #f1d;
+}
+
+@property --near-black {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #f1d;
+}
+
+@property --near-black-lighter {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #f1d;
+}
+
+@property --near-black-darker {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #f1d;
+}
+
+/* Call to action colors */
+@property --cta-default {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #f1d;
+}
+
+/* Component colors */
+@property --body-background {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #f1d;
+}
+
+@property --text-color {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #f1d;
+}
+
+@property --header-background-color {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #f1d;
+}
+
+@property --header-nav-text-color {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #f1d;
+}
+
+@property --header-nav-background-color {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #f1d;
+}
+
+@property --header-text-color {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #f1d;
+}
+
+@property --header-rule-color {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #f1d;
+}
+
+@property --background-highlight-color {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #f1d;
+}
+
+@property --text-highlight-color {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #f1d;
+}
+
+@property --input-color {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #f1d;
+}
+
+@property --input-bg {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #f1d;
+}
+
+@property --input-border {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #f1d;
+}
+
+/* Headings */
+@property --heading-color {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #f1d;
+}
+
+/* Cards */
+@property --card-color {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #f1d;
+}
+
+@property --card-background {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #f1d;
+}
+
+@property --card-color-highlight {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #f1d;
+}
+
+@property --card-background-highlight {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #f1d;
+}
+
+@property --card-color-lowlight {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #f1d;
+}
+
+@property --card-background-lowlight {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #f1d;
+}
+
+@property --card-border {
+  syntax: "*";
+  inherits: true;
+  initial-value: 1px solid transparent;
+}
+
+@property --card-link-color {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #f1d;
+}
+
+/* Shadows */
+@property --box-shadow {
+  syntax: "*";
+  inherits: true;
+  initial-value: none;
+}
+
+@property --box-shadow-hover {
+  syntax: "*";
+  inherits: true;
+  initial-value: none;
+}
+
+@property --box-shadow-border {
+  syntax: "*";
+  inherits: true;
+  initial-value: 1px solid transparent;
+}
+
+/* Buttons */
+@property --button-cta-bg {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #f1d;
+}
+
+@property --button-cta-color {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #f1d;
+}
+
+@property --button-cta-bg-hover {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #f1d;
+}
+
+@property --button-cta-color-hover {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #f1d;
+}
+
 /* stylelint-disable no-duplicate-selectors */
 
 /* eslint-disable cssicorn/no-duplicate-selectors */
