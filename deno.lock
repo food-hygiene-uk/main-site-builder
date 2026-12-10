@@ -46,7 +46,7 @@
     "npm:playwright@1.65.2": "1.65.2",
     "npm:postcss-preset-env@11.6.3": "11.6.3_postcss@8.5.34",
     "npm:postcss@8.5.34": "8.5.34",
-    "npm:prettier@3.10.1": "3.10.1",
+    "npm:prettier@3.10.2": "3.10.2",
     "npm:stylelint-config-standard@41.1.0": "41.1.0_stylelint@18.2.0",
     "npm:stylelint@18.2.0": "18.2.0",
     "npm:svgo@4.1.0": "4.1.0",
@@ -3187,8 +3187,8 @@
     "prelude-ls@1.2.1": {
       "integrity": "sha512-vkcDPrRZo1QZLbn5RLGPpg/WmIQ65qoWWhcGKf/b5eplkkarX0m9z8ppCat4mlOqUsWpyNuYgO3VRyrYHSzX5g=="
     },
-    "prettier@3.10.1": {
-      "integrity": "sha512-70vp3ZUYoPlFbF9uiTdXHUUCGEIp7d4+6p+8DYbkm2jP7x/3i/paXVF6dopSI3zd/CEitrZN1rc4i85xWmmXlg==",
+    "prettier@3.10.2": {
+      "integrity": "sha512-VQGIFOC0JNYLvfT57+Tre9wvgpc1Njx0JcnTDwRD6IFQGPTfPMghvi2A7gSwa/I0emKTK4KpBIN4mWYHyCDNDQ==",
       "bin": true
     },
     "proc-log@7.0.0": {
@@ -3617,7 +3617,7 @@
       "npm:playwright@1.65.2",
       "npm:postcss-preset-env@11.6.3",
       "npm:postcss@8.5.34",
-      "npm:prettier@3.10.1",
+      "npm:prettier@3.10.2",
       "npm:stylelint-config-standard@41.1.0",
       "npm:stylelint@18.2.0",
       "npm:svgo@4.1.0",
