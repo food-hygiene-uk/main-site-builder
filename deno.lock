@@ -24,7 +24,7 @@
     "npm:baseline-browser-mapping@2.11.42": "2.11.42",
     "npm:browserslist-lint@0.4.0": "0.4.0",
     "npm:browserslist@4.29.6": "4.29.6",
-    "npm:caniuse-lite@1.0.30001829": "1.0.30001829",
+    "npm:caniuse-lite@1.0.30001830": "1.0.30001830",
     "npm:cssnano-preset-advanced@10.0.0": "10.0.0_postcss@8.5.34",
     "npm:cssnano@10.0.1": "10.0.1_postcss@8.5.34",
     "npm:eslint-config-prettier@10.1.9": "10.1.9_eslint@10.16.0_jiti@2.7.0",
@@ -1218,8 +1218,8 @@
         "caniuse-lite"
       ]
     },
-    "caniuse-lite@1.0.30001829": {
-      "integrity": "sha512-FeVvlaVr3r+cdHIYXyZhtVkqroSYjYaoNxItxQNjusurUE+IqODawDsbzk02HJgi2RdKiaGGFm+EKbXku+yITg=="
+    "caniuse-lite@1.0.30001830": {
+      "integrity": "sha512-0TFl6VuW52V0JxUPXnqjNNxZ9I8bAH9to34KYZZBUWe/5yD+YBWda/mBXxlwnLLHm5LSoGyyo2KeuNheSJXywA=="
     },
     "ccount@2.0.1": {
       "integrity": "sha512-eyrF0jiFpY+3drT6383f1qhkbGsLSifNAjA61IUjZjmLCWjItY6LB9ft9YhoDgwfmclB2zhu51Lc7+95b8NRAg=="
@@ -3603,7 +3603,7 @@
       "npm:baseline-browser-mapping@2.11.42",
       "npm:browserslist-lint@0.4.0",
       "npm:browserslist@4.29.6",
-      "npm:caniuse-lite@1.0.30001829",
+      "npm:caniuse-lite@1.0.30001830",
       "npm:cssnano-preset-advanced@10.0.0",
       "npm:cssnano@10.0.1",
       "npm:eslint-config-prettier@10.1.9",
