@@ -14,7 +14,7 @@
     "jsr:@vento/vento@1.14.0": "1.14.0",
     "npm:@e18e/eslint-plugin@0.8.1": "0.8.1_eslint@10.16.0_jiti@2.7.0",
     "npm:@eslint/css@2.0.1": "2.0.1",
-    "npm:@eslint/json@2.1.1": "2.1.1",
+    "npm:@eslint/json@2.1.2": "2.1.2",
     "npm:@eslint/markdown@9.0.0": "9.0.0",
     "npm:@playwright/test@1.65.2": "1.65.2",
     "npm:@types/estree@1.0.6": "1.0.6",
@@ -720,8 +720,8 @@
         "@eslint/plugin-kit"
       ]
     },
-    "@eslint/json@2.1.1": {
-      "integrity": "sha512-ffVzPZALaJzxuo46ggBtJ9c8YBWKLMh/R35aFBHk/dRobmFNortJlHJfBWbHGuydoFeVZbvPy0PLX2wvCI9T9w==",
+    "@eslint/json@2.1.2": {
+      "integrity": "sha512-PwlV4KEEAD+Yni9wBIFb7/Pv/Hl0QoncfgkrDV5QixenlOFSzuNA9OCq4TXwbQxaII6ouMWSdAxvpvA/frW7OA==",
       "dependencies": [
         "@eslint/core",
         "@eslint/plugin-kit",
@@ -3595,7 +3595,7 @@
       "jsr:@vento/vento@1.14.0",
       "npm:@e18e/eslint-plugin@0.8.1",
       "npm:@eslint/css@2.0.1",
-      "npm:@eslint/json@2.1.1",
+      "npm:@eslint/json@2.1.2",
       "npm:@eslint/markdown@9.0.0",
       "npm:@playwright/test@1.65.2",
       "npm:@typescript-eslint/eslint-plugin@8.74.0",
