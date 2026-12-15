@@ -19,8 +19,8 @@
     "npm:@playwright/test@1.65.2": "1.65.2",
     "npm:@types/estree@1.0.6": "1.0.6",
     "npm:@types/node@*": "26.5.1",
-    "npm:@typescript-eslint/eslint-plugin@8.74.0": "8.74.0_@typescript-eslint+parser@8.74.0_eslint@10.16.0_typescript@6.0.3_jiti@2.7.0",
-    "npm:@typescript-eslint/parser@8.74.0": "8.74.0_eslint@10.16.0_typescript@6.0.3_jiti@2.7.0",
+    "npm:@typescript-eslint/eslint-plugin@8.75.0": "8.75.0_@typescript-eslint+parser@8.75.0_eslint@10.16.0_typescript@6.0.3_jiti@2.7.0",
+    "npm:@typescript-eslint/parser@8.75.0": "8.75.0_eslint@10.16.0_typescript@6.0.3",
     "npm:baseline-browser-mapping@2.11.42": "2.11.42",
     "npm:browserslist-lint@0.4.0": "0.4.0",
     "npm:browserslist@4.29.6": "4.29.6",
@@ -886,8 +886,8 @@
     "@types/unist@3.0.3": {
       "integrity": "sha512-ko/gIFJRv177XgZsZcBwnqJN5x/Gien8qNOn0D5bQU/zAzVf9Zt3BlcUiLqhV9y4ARk0GbT3tnUiPNgnTXzc/Q=="
     },
-    "@typescript-eslint/eslint-plugin@8.74.0_@typescript-eslint+parser@8.74.0_eslint@10.16.0_typescript@6.0.3_jiti@2.7.0": {
-      "integrity": "sha512-z3KXk1+Vm+d82ZRplOoC89ho4Rf1da5ju6sx8//92GnN532U62DGPjECXkkVqtYzIv0zoJlpO39SX2Z9tk6LVw==",
+    "@typescript-eslint/eslint-plugin@8.75.0_@typescript-eslint+parser@8.75.0_eslint@10.16.0_typescript@6.0.3_jiti@2.7.0": {
+      "integrity": "sha512-v5P+L8ewNJEfnuJ7wxiSeBGsMc+iExY2nqAk5Yc57VPWBtZTh6PpNvnUlZ+KqqeWGPKjOe6S+aHkZVePCzrA/Q==",
       "dependencies": [
         "@eslint-community/regexpp",
         "@typescript-eslint/parser",
@@ -902,8 +902,8 @@
         "typescript@6.0.3"
       ]
     },
-    "@typescript-eslint/parser@8.74.0_eslint@10.16.0_typescript@6.0.3_jiti@2.7.0": {
-      "integrity": "sha512-ecr8AYdig7avVkxaHdQvxHnIJ/mOyliO4Gv/uWF8q69vBew/z3sexqBwHUZX5Vql+Ns0w4sH6gBLkICGbOvJkA==",
+    "@typescript-eslint/parser@8.75.0_eslint@10.16.0_typescript@6.0.3": {
+      "integrity": "sha512-mhMAw99nJSrdPR+UWSy7UDvBGpfMGE9hPujCEY1vmYKj4QHos5numYOkRn+5qRmHyKX5LVjBtHVNZZNU+rmHJQ==",
       "dependencies": [
         "@typescript-eslint/scope-manager",
         "@typescript-eslint/types",
@@ -914,8 +914,8 @@
         "typescript@6.0.3"
       ]
     },
-    "@typescript-eslint/project-service@8.74.0_typescript@6.0.3": {
-      "integrity": "sha512-z/mymuE+JlEeSFIv3Mo70EvgG1Zz74Hl0IDfExfXutARAP834bt+MppTD7mVAwmZO0GdxdOAi0jbTam749eH6g==",
+    "@typescript-eslint/project-service@8.75.0_typescript@6.0.3": {
+      "integrity": "sha512-3D9zcinMobQCS9X/hdSJORXEgdzG57172peZak1I3bJiHQaZqBFyhDWdf+oUUcnOtytrL/vCZGUqGF40QsfEIQ==",
       "dependencies": [
         "@typescript-eslint/tsconfig-utils",
         "@typescript-eslint/types",
@@ -923,21 +923,21 @@
         "typescript@6.0.3"
       ]
     },
-    "@typescript-eslint/scope-manager@8.74.0": {
-      "integrity": "sha512-kpOdpu4CpWN5U38ox3f727DwWRBtUAVhyUJtqTBYe5gf2wYoxac7PgKP14txrxN7ICVtcjlLdzjqfRgpSnDKvQ==",
+    "@typescript-eslint/scope-manager@8.75.0": {
+      "integrity": "sha512-c3F79eSLeoPUA1fHaazW9yaGGWms685tI776J97YYaQhcf+k5FggeOeQdc8TAkXixsSOMSbwFkCzCG21Dc/xeg==",
       "dependencies": [
         "@typescript-eslint/types",
         "@typescript-eslint/visitor-keys"
       ]
     },
-    "@typescript-eslint/tsconfig-utils@8.74.0_typescript@6.0.3": {
-      "integrity": "sha512-p07wAuaS6BjCYgOSXKJi4YhvTnAf7fiG37e9THcpnYaQEt2QiTTYZWKwUFNgeRiywiMudazhzgddAirZ0GgHtQ==",
+    "@typescript-eslint/tsconfig-utils@8.75.0_typescript@6.0.3": {
+      "integrity": "sha512-e5qNxB9FM2WS11K68FG6wG8IOqu7chP+UF8a9iRE3qqUCn3xyJfTYtwV9UGkkjeYnIfRRhEKgAKLUuEJw/Wb5A==",
       "dependencies": [
         "typescript@6.0.3"
       ]
     },
-    "@typescript-eslint/type-utils@8.74.0_eslint@10.16.0_typescript@6.0.3_jiti@2.7.0": {
-      "integrity": "sha512-CV3Y3la8l3F9ANfxcfpgSSiQgJTe4IeLEoZV4O/gcW86Ugp8X6SKiQ0vm+QegXaRIbbDMokZZSF3A1CgiU/kPw==",
+    "@typescript-eslint/type-utils@8.75.0_eslint@10.16.0_typescript@6.0.3_jiti@2.7.0": {
+      "integrity": "sha512-Btuk2h4MGSPwgwssHV7NNwhZMobMD6X37SMsIazKc83g4jDqocXsAlCaR0HZP/ro/pxsleEqpIUujWu7qZRnyQ==",
       "dependencies": [
         "@typescript-eslint/types",
         "@typescript-eslint/typescript-estree",
@@ -948,11 +948,11 @@
         "typescript@6.0.3"
       ]
     },
-    "@typescript-eslint/types@8.74.0": {
-      "integrity": "sha512-MpnMrJCVNpP1iVL8NiHkQZgQqIMBH5ewDGUPBh1pqQXwFtMFjsl1M03QcYPXmv6stCKEiF0PN7CGbU1ZbXFzEA=="
+    "@typescript-eslint/types@8.75.0": {
+      "integrity": "sha512-bDZr54iF5Mv8+sgb4bMmR/mnEDW2MC8Ge0ZtCTWyHNOtNgYWrV4QzJsw6/pTXmpduX6TSKKExuX/ylh4rFIePg=="
     },
-    "@typescript-eslint/typescript-estree@8.74.0_typescript@6.0.3": {
-      "integrity": "sha512-wL348k6l92DNG+kPP5rVpKwNBoz7a3xRZy3TPKc1uymQttd7u7gcMv3eENmcuh4CjC4mO3FTM0DYstFXMyDLuw==",
+    "@typescript-eslint/typescript-estree@8.75.0_typescript@6.0.3": {
+      "integrity": "sha512-/YV664D7yeU8cQDrEFZTBJQYJVHcCBS1KF5SvpxBdrLlSxC1Y/UYFZ63sg5EvsKa4ttmyVtWJ6esDn0oiShwiw==",
       "dependencies": [
         "@typescript-eslint/project-service",
         "@typescript-eslint/tsconfig-utils",
@@ -970,8 +970,8 @@
         "@typescript/native@npm:typescript@6.0.3"
       ]
     },
-    "@typescript-eslint/utils@8.74.0_eslint@10.16.0_typescript@6.0.3_jiti@2.7.0": {
-      "integrity": "sha512-IpWXPxXXomzxyTcvjhZJexgdvtTR1TooLAPpuxzaGqQ8BHll1lf4Ysp/BTE/l0U5TJ+x1j7B4bEM8pLRrvY+XA==",
+    "@typescript-eslint/utils@8.75.0_eslint@10.16.0_typescript@6.0.3_jiti@2.7.0": {
+      "integrity": "sha512-VEYPv7w9qaqhXWmrueSMdKvlMUyPKYzXuIaJNQsns/l/fcS/2mZ3RmL1RyW9fnO3Q+odgu7SF/Qv1idQigaAlQ==",
       "dependencies": [
         "@eslint-community/eslint-utils",
         "@typescript-eslint/scope-manager",
@@ -981,8 +981,8 @@
         "typescript@6.0.3"
       ]
     },
-    "@typescript-eslint/visitor-keys@8.74.0": {
-      "integrity": "sha512-XSZmOtMUbWCBIM+2BK134FyMFxmll1mW2mPLk/PSwYQYzGIPMgJAqL929U4qXVizLv7Xq5b7r41/o7Ombuwk0g==",
+    "@typescript-eslint/visitor-keys@8.75.0": {
+      "integrity": "sha512-uuz/zMKujKQzgU4k5ehS/H85l1tWgRq6W4Lk2YsQqPeNwM4YuiP1ri/jlhow3UZvGOdbVuphzKLojMml5YTEJQ==",
       "dependencies": [
         "@typescript-eslint/types",
         "eslint-visitor-keys@5.0.1"
@@ -3598,8 +3598,8 @@
       "npm:@eslint/json@2.1.2",
       "npm:@eslint/markdown@9.0.0",
       "npm:@playwright/test@1.65.2",
-      "npm:@typescript-eslint/eslint-plugin@8.74.0",
-      "npm:@typescript-eslint/parser@8.74.0",
+      "npm:@typescript-eslint/eslint-plugin@8.75.0",
+      "npm:@typescript-eslint/parser@8.75.0",
       "npm:baseline-browser-mapping@2.11.42",
       "npm:browserslist-lint@0.4.0",
       "npm:browserslist@4.29.6",
