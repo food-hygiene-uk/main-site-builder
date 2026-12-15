@@ -21,7 +21,7 @@
     "npm:@types/node@*": "26.5.1",
     "npm:@typescript-eslint/eslint-plugin@8.75.0": "8.75.0_@typescript-eslint+parser@8.75.0_eslint@10.16.0_typescript@6.0.3_jiti@2.7.0",
     "npm:@typescript-eslint/parser@8.75.0": "8.75.0_eslint@10.16.0_typescript@6.0.3",
-    "npm:baseline-browser-mapping@2.11.42": "2.11.42",
+    "npm:baseline-browser-mapping@2.11.43": "2.11.43",
     "npm:browserslist-lint@0.4.0": "0.4.0",
     "npm:browserslist@4.29.6": "4.29.6",
     "npm:caniuse-lite@1.0.30001832": "1.0.30001832",
@@ -1143,8 +1143,8 @@
     "balanced-match@4.0.4": {
       "integrity": "sha512-BLrgEcRTwX2o6gGxGOCNyMvGSp35YofuYzw9h1IMTRmKqttAZZVU67bdb9Pr2vUHA8+j3i2tJfjO6C6+4myGTA=="
     },
-    "baseline-browser-mapping@2.11.42": {
-      "integrity": "sha512-zZavzWoNo65+3gcv5AQetEgQ86Rbsge3QPe3wjQFjl1D4/mYzqreOR6DkE0SMMBqYr95w0mLi+69+V0SSeOStQ==",
+    "baseline-browser-mapping@2.11.43": {
+      "integrity": "sha512-eIcauK+vxL4+QPckplIkzxBlJtVec3UlcoOQJIDr43rq+SmUTdfw/qzGx7MqjBYoE5VbwyZU4QYP7qlm9wI+9w==",
       "bin": true
     },
     "basic-auth@2.0.1": {
@@ -3600,7 +3600,7 @@
       "npm:@playwright/test@1.65.2",
       "npm:@typescript-eslint/eslint-plugin@8.75.0",
       "npm:@typescript-eslint/parser@8.75.0",
-      "npm:baseline-browser-mapping@2.11.42",
+      "npm:baseline-browser-mapping@2.11.43",
       "npm:browserslist-lint@0.4.0",
       "npm:browserslist@4.29.6",
       "npm:caniuse-lite@1.0.30001832",
