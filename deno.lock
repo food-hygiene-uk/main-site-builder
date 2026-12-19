@@ -19,7 +19,7 @@
     "npm:@playwright/test@1.66.0": "1.66.0",
     "npm:@types/estree@1.0.6": "1.0.6",
     "npm:@types/node@*": "26.5.1",
-    "npm:@typescript-eslint/eslint-plugin@8.75.0": "8.75.0_@typescript-eslint+parser@8.75.0__eslint@10.17.0__typescript@6.0.3__jiti@2.7.0_eslint@10.17.0_jiti@2.7.0",
+    "npm:@typescript-eslint/eslint-plugin@8.75.0": "8.75.0_@typescript-eslint+parser@8.75.0_eslint@10.17.0_typescript@6.0.3_jiti@2.7.0",
     "npm:@typescript-eslint/parser@8.75.0": "8.75.0_eslint@10.17.0_typescript@6.0.3_jiti@2.7.0",
     "npm:baseline-browser-mapping@2.11.44": "2.11.44",
     "npm:browserslist-lint@0.4.0": "0.4.0",
@@ -31,9 +31,9 @@
     "npm:eslint-cssicorn@0.3.0": "0.3.0_@eslint+css@2.0.1_eslint@10.17.0_jiti@2.7.0",
     "npm:eslint-package-json@3.0.0": "3.0.0_eslint@10.17.0_jiti@2.7.0",
     "npm:eslint-plugin-compat@7.0.2": "7.0.2_eslint@10.17.0_jiti@2.7.0",
-    "npm:eslint-plugin-jsdoc@65.7.5": "65.7.5_eslint@10.17.0_jiti@2.7.0",
+    "npm:eslint-plugin-jsdoc@65.8.0": "65.8.0_eslint@10.17.0_typescript@6.0.3_jiti@2.7.0",
     "npm:eslint-plugin-promise@7.3.0": "7.3.0_eslint@10.17.0_jiti@2.7.0",
-    "npm:eslint-plugin-unicorn@80.0.0": "80.0.0_eslint@10.17.0_jiti@2.7.0",
+    "npm:eslint-plugin-unicorn@80.0.0": "80.0.0_eslint@10.17.0_typescript@7.0.2_jiti@2.7.0",
     "npm:eslint@10.17.0": "10.17.0_jiti@2.7.0",
     "npm:estree-walker@3.0.3": "3.0.3",
     "npm:fast-check@4.11.0": "4.11.0",
@@ -662,8 +662,8 @@
         "@types/estree@1.0.11"
       ]
     },
-    "@es-joy/jsdoccomment@1.2.9": {
-      "integrity": "sha512-u8FCjGzHwqwLbtau1bJPiFF6AVVOGfixadHCgoUdmyA/GZFzK7cnBAP42i7ZM3wcbkpnWJubE2dxjuskxLEhNQ==",
+    "@es-joy/jsdoccomment@1.2.12": {
+      "integrity": "sha512-ET8MLRUfXwxa8uVGJxlMQqZTfW9IFK+VLrhfo/ONdOKNjX1akRIgcXYeG8r4v839lLUB9CiMc8papgc89gp/WQ==",
       "dependencies": [
         "@types/estree@1.0.11",
         "@typescript-eslint/types",
@@ -883,7 +883,7 @@
     "@types/unist@3.0.3": {
       "integrity": "sha512-ko/gIFJRv177XgZsZcBwnqJN5x/Gien8qNOn0D5bQU/zAzVf9Zt3BlcUiLqhV9y4ARk0GbT3tnUiPNgnTXzc/Q=="
     },
-    "@typescript-eslint/eslint-plugin@8.75.0_@typescript-eslint+parser@8.75.0__eslint@10.17.0__typescript@6.0.3__jiti@2.7.0_eslint@10.17.0_jiti@2.7.0": {
+    "@typescript-eslint/eslint-plugin@8.75.0_@typescript-eslint+parser@8.75.0_eslint@10.17.0_typescript@6.0.3_jiti@2.7.0": {
       "integrity": "sha512-v5P+L8ewNJEfnuJ7wxiSeBGsMc+iExY2nqAk5Yc57VPWBtZTh6PpNvnUlZ+KqqeWGPKjOe6S+aHkZVePCzrA/Q==",
       "dependencies": [
         "@eslint-community/regexpp",
@@ -1588,8 +1588,8 @@
         "semver"
       ]
     },
-    "eslint-plugin-jsdoc@65.7.5_eslint@10.17.0_jiti@2.7.0": {
-      "integrity": "sha512-/9Ar+hF8TSBL6gXGgfvd6CoAMu0NMjZkQ5Ff5ZpSy9vrcu6OnfnxRwNVtQrVsp97Q/UPOhjCQludVQiFVsGRnw==",
+    "eslint-plugin-jsdoc@65.8.0_eslint@10.17.0_typescript@6.0.3_jiti@2.7.0": {
+      "integrity": "sha512-UmFaWcLmjOJGAp5j/fCVpUfyjYT4VrwIEYi4mREVg+5Tqp20W/oig6ytZ4dq6Pi/mhHG8waDuD6nZUadcGMDkg==",
       "dependencies": [
         "@es-joy/escodegen",
         "@es-joy/jsdoccomment",
@@ -1608,10 +1608,10 @@
         "semver",
         "spdx-expression-parse@5.0.0",
         "to-valid-identifier",
-        "typescript@7.0.2"
+        "typescript@6.0.3"
       ],
       "optionalPeers": [
-        "typescript@7.0.2"
+        "typescript@6.0.3"
       ]
     },
     "eslint-plugin-promise@7.3.0_eslint@10.17.0_jiti@2.7.0": {
@@ -1621,7 +1621,7 @@
         "eslint"
       ]
     },
-    "eslint-plugin-unicorn@80.0.0_eslint@10.17.0_jiti@2.7.0": {
+    "eslint-plugin-unicorn@80.0.0_eslint@10.17.0_typescript@7.0.2_jiti@2.7.0": {
       "integrity": "sha512-aHqSTSY0VglZtQfPrAJQiYNGJgOnI2O5+yuavD3oVXnToUL15kqIN/Dl10pAxpud2v/rrXSiepRaDlYuNxjlWg==",
       "dependencies": [
         "@eslint-community/eslint-utils",
@@ -3599,7 +3599,7 @@
       "npm:eslint-cssicorn@0.3.0",
       "npm:eslint-package-json@3.0.0",
       "npm:eslint-plugin-compat@7.0.2",
-      "npm:eslint-plugin-jsdoc@65.7.5",
+      "npm:eslint-plugin-jsdoc@65.8.0",
       "npm:eslint-plugin-promise@7.3.0",
       "npm:eslint-plugin-unicorn@80.0.0",
       "npm:eslint@10.17.0",
