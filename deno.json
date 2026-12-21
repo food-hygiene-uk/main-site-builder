@@ -30,7 +30,7 @@
     "eslint-plugin-unicorn": "npm:eslint-plugin-unicorn@80.0.0",
     "eslint": "npm:eslint@10.17.0",
     "fast-check": "npm:fast-check@4.11.0",
-    "htmlnano": "npm:htmlnano@3.7.0",
+    "htmlnano": "npm:htmlnano@3.8.0",
     "http-server": "npm:http-server@14.1.1",
     "jiti": "npm:jiti@2.7.0",
     "playwright": "npm:playwright@1.66.0",
