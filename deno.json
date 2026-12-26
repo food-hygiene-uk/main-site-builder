@@ -27,7 +27,7 @@
     "eslint-plugin-compat": "npm:eslint-plugin-compat@7.0.2",
     "eslint-plugin-jsdoc": "npm:eslint-plugin-jsdoc@65.8.5",
     "eslint-plugin-promise": "npm:eslint-plugin-promise@7.3.0",
-    "eslint-plugin-unicorn": "npm:eslint-plugin-unicorn@80.0.0",
+    "eslint-plugin-unicorn": "npm:eslint-plugin-unicorn@81.0.2",
     "eslint": "npm:eslint@10.17.0",
     "fast-check": "npm:fast-check@4.11.0",
     "htmlnano": "npm:htmlnano@3.8.0",
