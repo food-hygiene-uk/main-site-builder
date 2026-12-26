@@ -26,7 +26,7 @@
     "npm:browserslist@4.29.6": "4.29.6",
     "npm:caniuse-lite@1.0.30001835": "1.0.30001835",
     "npm:cssnano-preset-advanced@10.0.0": "10.0.0_postcss@8.5.35",
-    "npm:cssnano@10.1.1": "10.1.1_postcss@8.5.35",
+    "npm:cssnano@10.2.0": "10.2.0_postcss@8.5.35",
     "npm:eslint-config-prettier@10.2.0": "10.2.0_eslint@10.17.0_jiti@2.7.0",
     "npm:eslint-cssicorn@0.3.0": "0.3.0_@eslint+css@2.0.1_eslint@10.17.0_jiti@2.7.0",
     "npm:eslint-package-json@3.0.0": "3.0.0_eslint@10.17.0_jiti@2.7.0",
@@ -118,8 +118,8 @@
         "keyv"
       ]
     },
-    "@colordx/core@7.5.0": {
-      "integrity": "sha512-RikRlLV2j5QR6Jj5NrJn/CxqZzuWgfya/OuDLng7ZG/ZYQ73drvDGjE0ad8oNk/02/E3W8kQv0hL5LjIK2H0/g=="
+    "@colordx/core@7.6.1": {
+      "integrity": "sha512-sp827Ru6AUeNPUvpdxtjONhD+YZxsM1ilwSP4f5rSt6XHMtfOK9OhavfjHik0iwfJKXNRmveEtcbQujA42y07Q=="
     },
     "@csstools/cascade-layer-name-parser@3.0.3_@csstools+css-parser-algorithms@4.0.3_@csstools+css-tokenizer@4.0.3": {
       "integrity": "sha512-9HiTRVY6yOywrAlBBlQ8KToKfwBlDmLNqTvh52BIe323BepJtFyWc+WQ4NnKWlTrvf3doP+EBOyAbnmFH/ay9Q==",
@@ -1400,6 +1400,16 @@
     "cssnano@10.1.1_postcss@8.5.35": {
       "integrity": "sha512-zYenkTu+/EP6oYn48ysClhPMxBRBTgyUqUS7kVLdnFVFDNDJAg7FyYKoRfdqobK+j0TVe19juq61CgtUfO2uXw==",
       "dependencies": [
+        "@csstools/css-tokenizer",
+        "browserslist",
+        "caniuse-lite",
+        "postcss",
+        "postcss-calc"
+      ]
+    },
+    "cssnano@10.2.0_postcss@8.5.35": {
+      "integrity": "sha512-iQ8qnfSw30+Yc1hVCgLHw90YFozZD9AQ4DsoIBhcPP94senvwNeBaBv2XcXytnlymE3h3ndUDP+jSI5r1VSVTw==",
+      "dependencies": [
         "@colordx/core",
         "@csstools/css-tokenizer",
         "browserslist",
@@ -1902,7 +1912,7 @@
         "@types/relateurl",
         "commander@15.1.0",
         "cosmiconfig",
-        "cssnano",
+        "cssnano@10.1.1_postcss@8.5.35",
         "entities@9.0.0",
         "parse5",
         "postcss",
@@ -1913,7 +1923,7 @@
         "tinyglobby"
       ],
       "optionalPeers": [
-        "cssnano",
+        "cssnano@10.1.1_postcss@8.5.35",
         "postcss",
         "svgo",
         "terser"
@@ -3609,7 +3619,7 @@
       "npm:browserslist@4.29.6",
       "npm:caniuse-lite@1.0.30001835",
       "npm:cssnano-preset-advanced@10.0.0",
-      "npm:cssnano@10.1.1",
+      "npm:cssnano@10.2.0",
       "npm:eslint-config-prettier@10.2.0",
       "npm:eslint-cssicorn@0.3.0",
       "npm:eslint-package-json@3.0.0",
