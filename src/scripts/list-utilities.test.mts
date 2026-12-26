@@ -1,6 +1,6 @@
 import { describe, it } from "node:test";
 import { assertEquals } from "@std/assert";
-import fc from "fast-check";
+import * as fc from "fast-check";
 import {
   filterEstablishments,
   sliceEstablishments,
@@ -181,8 +181,8 @@ describe("filterEstablishments", () => {
   });
 
   describe("Property-based tests", () => {
-    it("should always return an array", () => {
-      fc.assert(
+    it("should always return an array", async () => {
+      await fc.assert(
         fc.property(fc.array(fc.string()), fc.string(), (names, filterText) => {
           const establishments = names.map((name, index) =>
             createTestEstablishment(name, index)
@@ -194,8 +194,8 @@ describe("filterEstablishments", () => {
       );
     });
 
-    it("should never return more items than the input array", () => {
-      fc.assert(
+    it("should never return more items than the input array", async () => {
+      await fc.assert(
         fc.property(fc.array(fc.string()), fc.string(), (names, filterText) => {
           const establishments = names.map((name, index) =>
             createTestEstablishment(name, index)
@@ -207,8 +207,8 @@ describe("filterEstablishments", () => {
       );
     });
 
-    it("should return all items when filterText is empty", () => {
-      fc.assert(
+    it("should return all items when filterText is empty", async () => {
+      await fc.assert(
         fc.property(fc.array(fc.string()), (names) => {
           const establishments = names.map((name, index) =>
             createTestEstablishment(name, index)
@@ -220,8 +220,8 @@ describe("filterEstablishments", () => {
       );
     });
 
-    it("should only include establishments with matching business names", () => {
-      fc.assert(
+    it("should only include establishments with matching business names", async () => {
+      await fc.assert(
         fc.property(
           fc.array(fc.string({ minLength: 1 })),
           fc.string({ minLength: 1 }),
@@ -239,8 +239,8 @@ describe("filterEstablishments", () => {
       );
     });
 
-    it("should preserve the original order of establishments", () => {
-      fc.assert(
+    it("should preserve the original order of establishments", async () => {
+      await fc.assert(
         fc.property(
           fc.array(fc.string({ minLength: 1 })),
           fc.string({ minLength: 1 }),
@@ -263,8 +263,8 @@ describe("filterEstablishments", () => {
       );
     });
 
-    it("should not mutate the original array", () => {
-      fc.assert(
+    it("should not mutate the original array", async () => {
+      await fc.assert(
         fc.property(fc.array(fc.string()), fc.string(), (names, filterText) => {
           const establishments = names.map((name, index) =>
             createTestEstablishment(name, index)
@@ -409,8 +409,8 @@ describe("sliceEstablishments", () => {
   });
 
   describe("Property-based tests", () => {
-    it("should always return an array", () => {
-      fc.assert(
+    it("should always return an array", async () => {
+      await fc.assert(
         fc.property(
           fc.array(fc.string()),
           fc.integer({ min: 1, max: 100 }),
@@ -427,8 +427,8 @@ describe("sliceEstablishments", () => {
       );
     });
 
-    it("should never return more items than pageSize", () => {
-      fc.assert(
+    it("should never return more items than pageSize", async () => {
+      await fc.assert(
         fc.property(
           fc.array(fc.string()),
           fc.integer({ min: 1, max: 100 }),
@@ -445,8 +445,8 @@ describe("sliceEstablishments", () => {
       );
     });
 
-    it("should never return more items than the input array", () => {
-      fc.assert(
+    it("should never return more items than the input array", async () => {
+      await fc.assert(
         fc.property(
           fc.array(fc.string()),
           fc.integer({ min: 1, max: 100 }),
@@ -463,8 +463,8 @@ describe("sliceEstablishments", () => {
       );
     });
 
-    it("should return correct slice based on page and pageSize", () => {
-      fc.assert(
+    it("should return correct slice based on page and pageSize", async () => {
+      await fc.assert(
         fc.property(
           fc.array(fc.integer(), { minLength: 1 }),
           fc.integer({ min: 1, max: 10 }),
@@ -488,8 +488,8 @@ describe("sliceEstablishments", () => {
       );
     });
 
-    it("should preserve the order of establishments in the slice", () => {
-      fc.assert(
+    it("should preserve the order of establishments in the slice", async () => {
+      await fc.assert(
         fc.property(
           fc.array(fc.integer(), { minLength: 1 }),
           fc.integer({ min: 1, max: 10 }),
@@ -515,8 +515,8 @@ describe("sliceEstablishments", () => {
       );
     });
 
-    it("should not mutate the original array", () => {
-      fc.assert(
+    it("should not mutate the original array", async () => {
+      await fc.assert(
         fc.property(
           fc.array(fc.string()),
           fc.integer({ min: 1, max: 100 }),
@@ -540,8 +540,8 @@ describe("sliceEstablishments", () => {
       );
     });
 
-    it("should return empty array for pages beyond the data", () => {
-      fc.assert(
+    it("should return empty array for pages beyond the data", async () => {
+      await fc.assert(
         fc.property(
           fc.array(fc.string(), { maxLength: 50 }),
           fc.integer({ min: 1, max: 100 }),

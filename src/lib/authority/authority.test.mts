@@ -1,6 +1,6 @@
 import { assertEquals } from "@std/assert";
 import { describe, it } from "node:test";
-import fc from "fast-check";
+import * as fc from "fast-check";
 import { config as appConfig } from "../config/config.mts";
 import { encodeName as actualEncodeName } from "../file/file.mts";
 import type { Authority } from "../../ratings-data/types.mts";
@@ -62,8 +62,8 @@ describe("getCanonicalLinkURL", () => {
   describe("property-based tests", () => {
     const propertyTestOptions = { numRuns: 100 };
 
-    it("should prepend BASE_URL to the link URL for a valid friendly name", () => {
-      fc.assert(
+    it("should prepend BASE_URL to the link URL for a valid friendly name", async () => {
+      await fc.assert(
         fc.property(validFriendlyNameArbitrary, (friendlyName: string) => {
           const authority = createAuthority(friendlyName);
           const result = getCanonicalLinkURL(authority);
@@ -93,8 +93,8 @@ describe("getHtmlFilename", () => {
   describe("property-based tests", () => {
     const propertyTestOptions = { numRuns: 100 };
 
-    it("should append .html to the link URL for a valid friendly name", () => {
-      fc.assert(
+    it("should append .html to the link URL for a valid friendly name", async () => {
+      await fc.assert(
         fc.property(validFriendlyNameArbitrary, (friendlyName: string) => {
           const authority = createAuthority(friendlyName);
           const result = getHtmlFilename(authority);
@@ -124,8 +124,8 @@ describe("getLinkName", () => {
   describe("property-based tests", () => {
     const propertyTestOptions = { numRuns: 100 };
 
-    it("should correctly encode and URI encode a valid friendly name", () => {
-      fc.assert(
+    it("should correctly encode and URI encode a valid friendly name", async () => {
+      await fc.assert(
         fc.property(validFriendlyNameArbitrary, (friendlyName: string) => {
           const authority = createAuthority(friendlyName);
           const result = getLinkName(authority);
@@ -153,8 +153,8 @@ describe("getLinkURL", () => {
   describe("property-based tests", () => {
     const propertyTestOptions = { numRuns: 100 };
 
-    it("should prepend /l/ to the link name for a valid friendly name", () => {
-      fc.assert(
+    it("should prepend /l/ to the link name for a valid friendly name", async () => {
+      await fc.assert(
         fc.property(validFriendlyNameArbitrary, (friendlyName: string) => {
           const authority = createAuthority(friendlyName);
           const result = getLinkURL(authority);

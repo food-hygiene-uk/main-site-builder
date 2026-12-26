@@ -1,4 +1,4 @@
-import fc from "fast-check";
+import * as fc from "fast-check";
 import type { Establishment } from "./schema.mts";
 
 const ratingDateArbitrary = fc.oneof(
