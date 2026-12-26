@@ -1,6 +1,6 @@
 import { assertEquals } from "@std/assert";
 import { describe, it } from "node:test";
-import fc from "fast-check";
+import * as fc from "fast-check";
 import { sortEstablishments } from "./establishment.mjs";
 import { sort } from "../sort/sort.mts";
 import type { Establishment } from "../generate-site/schema.mts";
@@ -404,8 +404,8 @@ describe("sortEstablishments", () => {
   describe("property-based tests", () => {
     const propertyTestOptions = { numRuns: 100 };
 
-    it("should always return an array of the same length", () => {
-      fc.assert(
+    it("should always return an array of the same length", async () => {
+      await fc.assert(
         fc.property(
           fc.array(establishmentArbitrary, { minLength: 0, maxLength: 20 }),
           fc.constantFrom("name", "rating", "date"),
@@ -423,8 +423,8 @@ describe("sortEstablishments", () => {
       );
     });
 
-    it("should preserve all establishments (no loss or duplication)", () => {
-      fc.assert(
+    it("should preserve all establishments (no loss or duplication)", async () => {
+      await fc.assert(
         fc.property(
           fc.array(establishmentArbitrary, { minLength: 1, maxLength: 20 }),
           fc.constantFrom("name", "rating", "date"),
@@ -450,8 +450,8 @@ describe("sortEstablishments", () => {
       );
     });
 
-    it("should not mutate the original array", () => {
-      fc.assert(
+    it("should not mutate the original array", async () => {
+      await fc.assert(
         fc.property(
           fc.array(establishmentArbitrary, { minLength: 1, maxLength: 20 }),
           fc.constantFrom("name", "rating", "date"),
@@ -466,8 +466,8 @@ describe("sortEstablishments", () => {
       );
     });
 
-    it("should maintain sort stability when sorting by name ascending", () => {
-      fc.assert(
+    it("should maintain sort stability when sorting by name ascending", async () => {
+      await fc.assert(
         fc.property(
           fc.array(establishmentArbitrary, { minLength: 2, maxLength: 10 }),
           (establishments) => {
@@ -492,8 +492,8 @@ describe("sortEstablishments", () => {
       );
     });
 
-    it("should maintain sort stability when sorting by name descending", () => {
-      fc.assert(
+    it("should maintain sort stability when sorting by name descending", async () => {
+      await fc.assert(
         fc.property(
           fc.array(establishmentArbitrary, { minLength: 2, maxLength: 10 }),
           (establishments) => {
@@ -518,8 +518,8 @@ describe("sortEstablishments", () => {
       );
     });
 
-    it("should handle empty arrays", () => {
-      fc.assert(
+    it("should handle empty arrays", async () => {
+      await fc.assert(
         fc.property(
           fc.constantFrom("name", "rating", "date"),
           fc.constantFrom("natural", "reverse"),
@@ -532,8 +532,8 @@ describe("sortEstablishments", () => {
       );
     });
 
-    it("should handle single element arrays", () => {
-      fc.assert(
+    it("should handle single element arrays", async () => {
+      await fc.assert(
         fc.property(
           establishmentArbitrary,
           fc.constantFrom("name", "rating", "date"),
@@ -552,8 +552,8 @@ describe("sortEstablishments", () => {
       );
     });
 
-    it("should produce consistent results for the same input", () => {
-      fc.assert(
+    it("should produce consistent results for the same input", async () => {
+      await fc.assert(
         fc.property(
           fc.array(establishmentArbitrary, { minLength: 2, maxLength: 10 }),
           fc.constantFrom("name", "rating", "date"),
@@ -577,8 +577,8 @@ describe("sortEstablishments", () => {
       );
     });
 
-    it("should reverse the order when toggling sortDirection for name sort with unique names", () => {
-      fc.assert(
+    it("should reverse the order when toggling sortDirection for name sort with unique names", async () => {
+      await fc.assert(
         fc.property(
           fc
             .array(establishmentArbitrary, { minLength: 2, maxLength: 10 })

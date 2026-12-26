@@ -1,6 +1,6 @@
 import { assert, assertEquals, assertThrows } from "@std/assert";
 import { describe, it } from "node:test";
-import fc from "fast-check";
+import * as fc from "fast-check";
 import { encodeName, forTestingOnly } from "./file.mts";
 
 const NULL_CHAR = "\u{0}";
@@ -72,8 +72,8 @@ describe("encodeName", () => {
       }
     });
 
-    it("should produce valid filenames from various inputs (excluding reserved names)", () => {
-      fc.assert(
+    it("should produce valid filenames from various inputs (excluding reserved names)", async () => {
+      await fc.assert(
         fc.property(nonReservedStringArbitrary, (inputString) => {
           const result = encodeName(inputString);
 
