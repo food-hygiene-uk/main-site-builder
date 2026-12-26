@@ -3,6 +3,9 @@ import { describe, it } from "node:test";
 import fc from "fast-check";
 import { encodeName, forTestingOnly } from "./file.mts";
 
+const NULL_CHAR = "\u{0}";
+const UNIT_SEPARATOR = "\u{1F}";
+const INVALID_CHARS = String.raw`<>:"/\|?*` + NULL_CHAR + "-" + UNIT_SEPARATOR;
 const validFilenameRegex = /^[a-z0-9-]*$/;
 
 describe("encodeName", () => {
@@ -21,14 +24,14 @@ describe("encodeName", () => {
   });
 
   it("replaces invalid characters with underscores", () => {
-    const input = 'invalid<>:"/\\|?*\u{0}-\u{1F}filename';
+    const input = `invalid${INVALID_CHARS}filename`;
     const expected = "invalid------------filename";
     const result = encodeName(input);
     assertEquals(result, expected);
   });
 
   it("handles string with only invalid characters", () => {
-    const input = '<>:"/\\|?*\u{0}-\u{1F}';
+    const input = INVALID_CHARS;
     const expected = "------------";
     const result = encodeName(input);
     assertEquals(result, expected);
