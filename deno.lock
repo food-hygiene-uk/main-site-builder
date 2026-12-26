@@ -31,7 +31,7 @@
     "npm:eslint-cssicorn@0.3.0": "0.3.0_@eslint+css@2.0.1_eslint@10.17.0_jiti@2.7.0",
     "npm:eslint-package-json@3.0.0": "3.0.0_eslint@10.17.0_jiti@2.7.0",
     "npm:eslint-plugin-compat@7.0.2": "7.0.2_eslint@10.17.0_jiti@2.7.0",
-    "npm:eslint-plugin-jsdoc@65.8.5": "65.8.5_eslint@10.17.0_typescript@7.1.2_jiti@2.7.0",
+    "npm:eslint-plugin-jsdoc@65.8.8": "65.8.8_eslint@10.17.0_typescript@7.1.2_jiti@2.7.0",
     "npm:eslint-plugin-promise@7.3.0": "7.3.0_eslint@10.17.0_jiti@2.7.0",
     "npm:eslint-plugin-unicorn@80.0.0": "80.0.0_eslint@10.17.0_typescript@7.1.2_jiti@2.7.0",
     "npm:eslint@10.17.0": "10.17.0_jiti@2.7.0",
@@ -1584,8 +1584,8 @@
         "semver"
       ]
     },
-    "eslint-plugin-jsdoc@65.8.5_eslint@10.17.0_typescript@7.1.2_jiti@2.7.0": {
-      "integrity": "sha512-Ww1rsvwbrqxbOWluvG8GzfmlqOh7kNugNoA+GJ60gQnEptB55AmB7EEd6vT2/MFUK65JD7ITQlFwmpnJ/nNzHw==",
+    "eslint-plugin-jsdoc@65.8.8_eslint@10.17.0_typescript@7.1.2_jiti@2.7.0": {
+      "integrity": "sha512-7IWXZf90AKijRn4xz4VMzi0hO8mXDgriXbtPet6sfcxz01NBYNUHEbTYd5DmY4dTHqHKH1DqR/OwxUEHTWW9aQ==",
       "dependencies": [
         "@es-joy/escodegen",
         "@es-joy/jsdoccomment",
@@ -3614,7 +3614,7 @@
       "npm:eslint-cssicorn@0.3.0",
       "npm:eslint-package-json@3.0.0",
       "npm:eslint-plugin-compat@7.0.2",
-      "npm:eslint-plugin-jsdoc@65.8.5",
+      "npm:eslint-plugin-jsdoc@65.8.8",
       "npm:eslint-plugin-promise@7.3.0",
       "npm:eslint-plugin-unicorn@80.0.0",
       "npm:eslint@10.17.0",
