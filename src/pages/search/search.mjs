@@ -478,7 +478,7 @@ export const handlePageChange = async (page) => {
   state.currentPage = page;
 
   // Update URL to reflect new page
-  state.searchParams.set("pageNumber", page.toString());
+  state.searchParams.set("pageNumber", String(page));
   const newRelativePathQuery =
     location.pathname + "?" + state.searchParams.toString();
   history.pushState(null, "", newRelativePathQuery);
