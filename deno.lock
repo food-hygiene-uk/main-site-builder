@@ -15,7 +15,7 @@
     "npm:@e18e/eslint-plugin@0.8.1": "0.8.1_eslint@10.17.0_jiti@2.7.0",
     "npm:@eslint/css@2.0.1": "2.0.1",
     "npm:@eslint/json@2.1.2": "2.1.2",
-    "npm:@eslint/markdown@9.0.0": "9.0.0",
+    "npm:@eslint/markdown@9.1.0": "9.1.0",
     "npm:@playwright/test@1.66.1": "1.66.1",
     "npm:@types/estree@1.0.6": "1.0.6",
     "npm:@types/node@*": "26.5.1",
@@ -729,8 +729,8 @@
         "natural-compare"
       ]
     },
-    "@eslint/markdown@9.0.0": {
-      "integrity": "sha512-287jt3NwhChN7TLsWq44IB5vUAKwwNXafzLlR1CMcQK5/4mAwbwwAzqr/S7gCYRRJOSHCgGXzIV9uPCh1P810A==",
+    "@eslint/markdown@9.1.0": {
+      "integrity": "sha512-LTAw8cb6GD1xDL5ivJQB8hnm4XKzNayGFP7mFsGfiPP4aUc9OGtrfFiDOPyqVqpqGJQ8dPT5eOmXDN4ATMQP9Q==",
       "dependencies": [
         "@eslint/core",
         "@eslint/plugin-kit",
@@ -2209,8 +2209,8 @@
         "unist-util-is"
       ]
     },
-    "mdast-util-to-markdown@2.2.4": {
-      "integrity": "sha512-aCsogoZ2Oz1EItAlC12A+/uGuzp+CWlDU0xZ3o5jbJaepLsOu2tlxpvHslnX5dRhspD1gxNVkBtYG0yMiIpXoQ==",
+    "mdast-util-to-markdown@2.2.6": {
+      "integrity": "sha512-GDbyC4afP2aT/HEji0xCZw2EC3rx38tYMXPPM9nMPEVd9VF1876GjqxxIgne6IwrmywDRbMv4p1+uBNrmmAROA==",
       "dependencies": [
         "@types/mdast",
         "@types/unist",
@@ -3611,7 +3611,7 @@
       "npm:@e18e/eslint-plugin@0.8.1",
       "npm:@eslint/css@2.0.1",
       "npm:@eslint/json@2.1.2",
-      "npm:@eslint/markdown@9.0.0",
+      "npm:@eslint/markdown@9.1.0",
       "npm:@playwright/test@1.66.1",
       "npm:@typescript-eslint/eslint-plugin@8.76.0",
       "npm:@typescript-eslint/parser@8.76.0",
